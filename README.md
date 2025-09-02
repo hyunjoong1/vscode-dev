@@ -1,2 +1,2 @@
 # vscode-dev
-연습
+practice
